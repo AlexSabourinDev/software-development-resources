@@ -1134,6 +1134,7 @@ A collection of links for various fields of software development (Mostlt Graphic
 * [What's the fastest way of checking if 2 AABB intersect? (Stack Exchange)](https://gamedev.stackexchange.com/questions/93035/whats-the-fastest-way-checking-if-two-moving-aabbs-intersect)
 * [Swept AABB and response (Blog Post)](https://www.gamedev.net/tutorials/_/technical/game-programming/swept-aabb-collision-detection-and-response-r3084/)
 * [Axis-Aligned Bounding Dual Simplex (Google Doc)](https://docs.google.com/document/d/15F1ujW8ROTDMtQFkn29_ZybhkvSJcGGzzuyPWcVsToU/edit)
+* [SIMD For Collision (Blog Post)](https://box2d.org/posts/2026/07/simd-for-collision/)
 
 ## Misc
 
